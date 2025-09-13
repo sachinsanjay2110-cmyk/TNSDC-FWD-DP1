@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <style>
+      /* ===== Global Styles ===== */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background: #f4f4f9;
+        color: #335;
+        line-height: 1.6;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      header {
+        background: #333;
+        color: #fff;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+      }
+
+      nav ul li {
+        margin: 0 15px;
+      }
+
+      nav ul li a {
+        color: #fff;
+        transition: 0.3s;
+      }
+
+      nav ul li a:hover {
+        color: #f39c12;
+      }
+
+      /* ===== Hero Section ===== */
+      .hero {
+        height: 90vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background:   url(  '  moon.jpeg'  )  no-repeat center/cover;
+        color: #fff;
+      }
+
+      .hero h2 {
+        font-size: 2.5rem;
+      }
+
+      .hero p {
+        margin: 10px 0 20px;
+        font-size: 1.2rem;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #f39c12;
+        color: #fff;
+        border-radius: 5px;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: #d35400;
+      }
+
+      /* ===== Sections ===== */
+      section {
+        padding: 60px 20px;
+        max-width: 1000px;
+        margin: auto;
+      }
+
+      section h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 2rem;
+        color: #333;
+        position: relative;
+      }
+
+      section h2::after {
+        content: "";
+        width: 60px;
+        height: 3px;
+        background: #f39c12;
+        display: block;
+        margin: 10px auto;
+      }
+
+      /* ===== About ===== */
+      .about p {
+        max-width: 700px;
+        margin: auto;
+        text-align: center;
+      }
+
+      /* ===== Skills ===== */
+      .skills-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .skill {
+        background: #fff;
+        padding: 15px 25px;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      /* ===== Projects ===== */
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+
+      .project {
+        background: #fff;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: 0.3s;
+      }
+
+      .project:hover {
+        transform: translateY(-5px);
+      }
+
+      .project img {
+        max-width: 100%;
+        border-radius: 5px;
+        margin-bottom: 10px;
+      }
+
+      /* ===== Contact ===== */
+      .contact form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        max-width: 600px;
+        margin: auto;
+      }
+
+      .contact input,
+      .contact textarea {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 1rem;
+      }
+
+      .contact button {
+        padding: 10px;
+        border: none;
+        background: #f39c12;
+        color: #fff;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .contact button:hover {
+        background: #d35400;
+      }
+
+      /* ===== Footer ===== */
+      footer {
+        text-align: center;
+        padding: 20px;
+        background: #333;
+        color: #fff;
+        margin-top: 40px;
+      }
+
+/* ===== Profile ===== */
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.profile-container img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;          /* Ensures image fits perfectly */
+  border: 5px solid gray;  /* Square frame */
+  border-radius: 10px;        /* Slightly rounded corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Depth */
+}
+
+
+
+
+    </style>
+  </head>
+  <body>
+    <!-- ===== Header ===== -->
+    <header>
+      <h1>My Portfolio</h1>
+      <nav>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+<!-- ===== Profile ===== -->
+
+    
+
+
+
+
+
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+
+<!-- ===== Profile ===== -->
+<section id="profile" class="profile">
+  <h2>My Profile</h2>
+  <div class="profile-container">
+    <img src="  image1.jpg" alt="Profile Picture">
+    <p>
+      
+    </p>
+  </div>
+</section>
+
+
+
+
+
+
+
+      <h2>Hello, I'm <span style="color: #f39c12">SACHIN
+        <p>    a creative web developer who enjoys building modern,
+      user-friendly websites and applications. I focus on writing clean, efficient code
+      and crafting engaging user experiences.</p>
+      </span></h2>
+      <p>Web Developer | Designer | Creator</p>
+      <br>
+      <br>
+      <a href="#projects" class="btn">View My Work</a>
+    </section>
+   
+<br>
+<br>
+<br>
+<br>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="about">
+      <h2>About Me</h2>
+      <img
+      <p>
+        I’m a passionate web developer who loves building interactive and modern
+        websites. I enjoy coding, solving problems, and learning new
+        technologies.
+      </p>
+      
+      
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="skills">
+      <h2>My Skills</h2>
+      <div class="skills-list">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">react</div>
+        <div class="skill">Python</div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project">
+          <img src="https://picsum.photos/400/250" alt="Project 1" />
+          <h3>Project One</h3>
+          <p><b>SKILLBUILD PROFILE</b>   </p>
+          <a href="  https://sachinsanjay2110-cmyk.github.io/profile/   "> view 1</a>
+        </div>
+        <div class="project">
+          <img src="https://picsum.photos/401/250" alt="Project 2" />
+          <h3>Project Two</h3>
+          <p><b>SIMPLE HTML PAGE  </b>  </p>
+          <a href="  https://sachinsanjay2110-cmyk.github.io/simple/   "> view 2</a>
+        </div>
+        <div class="project">
+          <img src="https://picsum.photos/402/250" alt="Project 3" />
+          <h3>Project Three</h3>
+          <p><b> CLASS TIME TABLE.  </b>  </p>
+          <a href="https://sachinsanjay2110-cmyk.github.io/time-table/     "> view 3</a>
+        </div>
+        <div class="project">
+          <img src="https://picsum.photos/403/250" alt="Project 4" />
+          <h3>Project four</h3>
+          <p><b>  MEDIA.   </b>  </p>
+          <a href=" https://sachinsanjay2110-cmyk.github.io/media/    "> view 4</a>
+        </div>
+        <div class="project">
+          <img src="https://picsum.photos/404/250" alt="Project 5" />
+          <h3>Project five</h3>
+          <p>  <b>ONLINE REGISTRATION FORM. </b>   </p>
+          <a href=" https://sachinsanjay2110-cmyk.github.io/form/    "> view 5</a>
+        </div>
+        <div class="project">
+          <img src="https://picsum.photos/405/250" alt="Project 6" />
+          <h3>Project six</h3>
+          <p><b>STUDENT ID CARD. </b>   </p>
+          <a href="   https://sachinsanjay2110-cmyk.github.io/identity/  "> view 6</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="contact">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="formMessage" style="text-align: center; margin-top: 10px"></p>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <p>© 2025 SACHIN | All Rights Reserved</p>
+    </footer>
+
+    <script>
+      // Simple form handler
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          document.getElementById("formMessage").textContent =
+            "✅ Thank you! Your message has been sent.";
+          this.reset();
+        });
+
+      // Smooth scroll
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          document.querySelector(this.getAttribute("href")).scrollIntoView({
+            behavior: "smooth",
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
